@@ -67,6 +67,10 @@ A powerful Minecraft Fabric mod that allows players to burn any local audio file
 - **Gemini**
 - **IENBU77**
 
+### 📬 Feedback & Support
+If you encounter any bugs, have suggestions, or want to share feedback, please email:  
+📧 **`dashuaige282@gmail.com`** (or open an issue on GitHub)
+
 ### 🛠️ Building from Source
 ```bash
 # Windows
@@ -137,6 +141,10 @@ The compiled mod JAR will be located at `build/libs/local-music-disc-1.0.0.jar`.
 - **Gemini**
 - **IENBU77**
 
+### 📬 反馈与建议
+如果您在使用过程中发现任何 Bug、问题或有改进建议，欢迎发送邮件至反馈邮箱：  
+📧 **`dashuaige282@gmail.com`**（或在 GitHub 提交 Issue）
+
 ---
 
 <a name="japanese-日本語"></a>
@@ -163,22 +171,22 @@ Minecraft Fabric向けの多機能カスタムレコードMODです。PC内の�
 #### 1. ブランクディスク (3枚作成)
 ```text
 ┌──────┬──────┬──────┐
-│  紙  │ 鉄インゴット │  紙  │
+│  紙  │ 铁インゴット │  紙  │
 ├──────┼──────┼──────┤
-│ 鉄インゴット │ 黒色の染料 │ 鉄インゴット │ ===> 3 × ブランクディスク
+│ 铁インゴット │ 黒色の染料 │ 铁インゴット │ ===> 3 × ブランクディスク
 ├──────┼──────┼──────┤
-│  紙  │ 鉄インゴット │  紙  │
+│  紙  │ 铁インゴット │  紙  │
 └──────┴──────┴──────┘
 ```
 
 #### 2. レコード書き込み機 (Music Burner)
 ```text
 ┌──────┬──────┬──────┐
-│ 鉄インゴット │ 鉄インゴット │ 鉄インゴット │
+│ 铁インゴット │ 铁インゴット │ 铁インゴット │
 ├──────┼──────┼──────┤
-│ 鉄インゴット │ ダイヤ │ 鉄インゴット │ ===> 1 × レコード書き込み機
+│ 铁インゴット │ ダイヤ │ 铁インゴット │ ===> 1 × レコード書き込み機
 ├──────┼──────┼──────┤
-│ 鉄インゴット │ 鉄インゴット │ 鉄インゴット │
+│ 铁インゴット │ 铁インゴット │ 铁インゴット │
 └──────┴──────┴──────┘
 ```
 
@@ -187,6 +195,10 @@ Minecraft Fabric向けの多機能カスタムレコードMODです。PC内の�
 - **Claude**
 - **Gemini**
 - **IENBU77**
+
+### 📬 フィードバック・お問い合わせ
+バグ報告やご意見・ご要望がございましたら、下記メールアドレスまでお気軽にお送りください：  
+📧 **`dashuaige282@gmail.com`**（またはGitHubのIssueへ）
 
 ---
 
@@ -239,6 +251,10 @@ Minecraft Fabric용 고기능 커스텀 음반 모드입니다. 컴퓨터에 저
 - **Gemini**
 - **IENBU77**
 
+### 📬 피드백 및 문의
+버그 제보나 의견 및 건의사항이 있으시면 아래 이메일로 보내주시기 바랍니다：  
+📧 **`dashuaige282@gmail.com`** (또는 GitHub Issue)
+
 ---
 
 <a name="español-spanish"></a>
@@ -289,6 +305,10 @@ Minecraft Fabric용 고기능 커스텀 음반 모드입니다. 컴퓨터에 저
 - **Claude**
 - **Gemini**
 - **IENBU77**
+
+### 📬 Comentarios y Soporte
+Si encuentras algún error o tienes sugerencias, por favor envía un correo electrónico a:  
+📧 **`dashuaige282@gmail.com`** (o abre un Issue en GitHub)
 
 ---
 
