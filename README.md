@@ -1,77 +1,179 @@
-# Local Music Disc
+# 🎵 Local Music Disc (本地音乐唱片) v2.0.0
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-26.2-brightgreen.svg)](https://minecraft.net/)
-[![Fabric](https://img.shields.io/badge/Fabric-0.19.3-blue.svg)](https://fabricmc.net/)
-[![Java](https://img.shields.io/badge/Java-25-orange.svg)](https://openjdk.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Minecraft Version](https://img.shields.io/badge/Minecraft-26.2%20(1.21.4)-green.svg)](https://minecraft.net/)
+[![Fabric Loader](https://img.shields.io/badge/Fabric-0.19.3+-blue.svg)](https://fabricmc.net/)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
+[![Java: 25+](https://img.shields.io/badge/Java-25+-orange.svg)](https://adoptium.net/)
 
-> 🌐 **Language Quick Links**: [English](#english) | [中文 (Chinese)](#chinese-中文) | [日本語 (Japanese)](#japanese-日本語) | [한국어 (Korean)](#korean-한국어) | [Español (Spanish)](#español-spanish)
+🌐 **Language Quick Links**:  
+[English](#english) | [中文 (Chinese)](#chinese-中文) | [日本語 (Japanese)](#japanese-日本語) | [한국어 (Korean)](#korean-한국어) | [Español (Spanish)](#español-spanish)
+
+> ⚠️ **Disclaimer / AI Generation Notice**:  
+> This project was developed and created with the assistance of Artificial Intelligence (AI). Automated translation tools were used for multilingual documentation. As a result, there may be translation inaccuracies, terminology nuances, or potential errors. Feel free to submit an issue or pull request if you notice any mistakes!
 
 ---
 
 <a name="english"></a>
 ## 🇬🇧 English
 
-> ⚠️ **Disclaimer / AI Generation Notice**:  
-> This project was developed and created with the assistance of Artificial Intelligence (AI). Automated translation tools were used for multilingual documentation. As a result, there may be translation inaccuracies, terminology nuances, or potential errors. Feel free to submit an issue or pull request if you notice any mistakes!
+A powerful and immersive Minecraft Fabric mod designed primarily for **offline and local music playback**. It allows players to burn local audio files (`.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a`, etc.) stored on their devices into custom music discs and multi-track albums. Features real-time 3D spatial audio, a full-featured in-game Jukebox control panel, native album artwork extraction & rendering, dynamic rainbow marquee lighting, and custom multi-key chords!
 
-A powerful Minecraft Fabric mod that allows players to burn any local audio files (`.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a`, etc.) onto in-game custom music discs, enabling real-time 3D spatial audio playback in vanilla Jukeboxes with distance attenuation, colorful note particles, game pause synchronization, and actionbar HUD popups!
+### ⚖️ Legal Compliance, Safe Gaming & Content Disclaimer
 
-### ✨ Key Features
-- 🎵 **Burn Any Local Audio**: Supports `.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a`, and more without needing custom resource packs or restarting the game.
-- 🔊 **Realistic 3D Spatial Audio**: Computes Euclidean distance between player and Jukebox block every millisecond (attenuates smoothly up to 64 blocks away).
-- 🎛️ **Vanilla Audio Settings Integration**: Fully responds to Minecraft's **Master Volume** and **Jukebox/Note Blocks Volume** sliders.
-- ⏸️ **Game Pause & World Disconnect Sync**:
-  - Automatically pauses audio when pressing **ESC** to pause the game, and resumes seamlessly when returning.
-  - Automatically stops and frees audio lines when exiting the world / returning to Title Screen.
-- ✨ **Note Particles Effect**: Spawns colorful `ParticleTypes.NOTE` particles floating above the Jukebox during playback.
-- 💬 **Now Playing HUD**: Displays the vanilla yellow `♪ Now Playing: Title - Artist` actionbar overlay upon insertion.
-- 📁 **Native File Picker GUI**: Includes a **Browse** button powered by native Win32/LWJGL dialogs to easily pick audio files from your hard drive.
-- 🎁 **Dedicated Creative Tab**: Direct access to all mod items from the custom Creative Mode tab.
+> [!IMPORTANT]
+> **1. Offline / Local Audio Focus**: This mod is developed as a tool specifically designed for **offline/local music enjoyment** using audio files stored on the user's local storage.  
+> **2. Strict Anti-Abuse Stance**: The developers **firmly oppose, condemn, and prohibit** using this mod to import, upload, broadcast, or transmit any illegal, copyright-infringing, abusive, defamatory, politically extremist, violent, sexually explicit, or otherwise unlawful audio and image content.  
+> **3. Safe & Healthy Gaming**: We strongly advocate for a clean, civilized, positive, and lawful gaming environment.  
+> **4. Lack of Built-in Moderation & Call for Server Admin Oversight**: This mod is a neutral utility and **does NOT include automated content moderation, censorship, or auditing tools**. Server administrators, realm hosts, and community managers are urged to strengthen supervision, enforce community guidelines, and moderate user-imported audio content on multiplayer servers.  
+> **5. User Responsibility**: Users and server owners assume full legal responsibility for any content they choose to burn or play. The mod authors disclaim all liability for any misuse or legal infractions committed by users.
+
+### ✨ Key Features (v2.0.0)
+
+* 🎵 **Burn Offline & Local Audio**: Supports `.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a`, and more from your hard drive without needing resource packs or restarting the game.
+* 💽 **Multi-track Dynamic Albums**: Burn multiple songs into a single album record with an interactive, paginated Album Management GUI (Rename albums, add pages, organize tracks).
+* 🎮 **Interactive Jukebox Control Panel**:
+  * Seamless playback controls: Play/Pause, Previous, Next, Repeat (`🔁`), Shuffle (`🔀`), and Single-track loop (`🔂`).
+  * Draggable Seekbar with real-time progress and negative countdown timer (`-02:45`).
+  * **Non-pausing**: Opening the controller does not freeze the game world in singleplayer.
+* 🎨 **True-to-Life Album Artwork**:
+  * Automatically extracts embedded ID3/FLAC/M4A cover artwork or fetches from URL.
+  * Corrected sRGB color pipeline ensures 100% natural, vibrant colors.
+  * Slim single-layer 3D disc item rendering in inventory, hand, item frames, and dropped items.
+* 🌈 **Rainbow Marquee (跑马灯) Lighting**:
+  * Real-time shifting RGB gradient Actionbar subtitles.
+  * Jukebox note particles dynamically dance through the full spectrum of rainbow colors.
+* ⌨️ **Customizable Multi-Key Chords**:
+  * Capture single keys (`R`, `G`, `M`) or multi-key combinations (`Ctrl + V + M`) in ModMenu settings.
+  * Press ESC anytime to cancel or save your combination.
+* 🔊 **Realistic 3D Spatial Audio & Volume Sliders**: Smooth Euclidean distance attenuation (up to 64 blocks) and deep integration with Minecraft's Master and Jukebox/Note Blocks volume sliders.
+* 🧩 **Mod Compatibility**: Fully integrated with **Mod Menu** and **Jade**.
+
+---
 
 ### 🔨 Crafting Recipes
 
 #### 1. Blank Disc (Yields 3)
 ```text
-┌────────┬────────────┬────────┐
-│ Paper  │ Iron Ingot │ Paper  │
-├────────┼────────────┼────────┤
-│IronIngot│ Black Dye │IronIngot│ ===> 3 × Blank Disc
-├────────┼────────────┼────────┤
-│ Paper  │ Iron Ingot │ Paper  │
-└────────┴────────────┴────────┘
+┌──────────┬────────────┬──────────┐
+│  Paper   │ Iron Ingot │  Paper   │
+├──────────┼────────────┼──────────┤
+│Iron Ingot│ Black Dye  │Iron Ingot│  ===>  3 × Blank Disc
+├──────────┼────────────┼──────────┤
+│  Paper   │ Iron Ingot │  Paper   │
+└──────────┴────────────┴──────────┘
 ```
 
 #### 2. Music Burner
 ```text
-┌──────────┬──────────┬──────────┐
-│Iron Ingot│Iron Ingot│Iron Ingot│
-├──────────┼──────────┼──────────┤
-│Iron Ingot│ Diamond  │Iron Ingot│ ===> 1 × Music Burner
-├──────────┼──────────┼──────────┤
-│Iron Ingot│Iron Ingot│Iron Ingot│
-└──────────┴──────────┴──────────┘
+┌──────────┬────────────┬──────────┐
+│Iron Ingot│ Iron Ingot │Iron Ingot│
+├──────────┼────────────┼──────────┤
+│Iron Ingot│  Diamond   │Iron Ingot│  ===>  1 × Music Burner
+├──────────┼────────────┼──────────┤
+│Iron Ingot│ Iron Ingot │Iron Ingot│
+└──────────┴────────────┴──────────┘
 ```
 
+---
+
 ### 📖 How to Use
-1. Place and right-click the **Music Burner**;
-2. Place a **Blank Disc** into the left slot;
-3. Click the **Browse** button to select your local music file (or paste its full path);
-4. Verify the metadata preview and click **Burn Disc**;
-5. Take the resulting **Custom Music Disc** from the right output slot;
-6. Right-click any **Jukebox** to start playing! Right-click with an empty hand to eject.
 
-### 👥 Authors & Credits
-- **Googleantigravity**
-- **Claude**
-- **Gemini**
-- **IENBU77**
+1. **Burn Music**:
+   - Place and right-click the **Music Burner**;
+   - Place a **Blank Disc** (or existing Disc/Album) into the input slot;
+   - Click **Browse** to choose local music files (or paste the file path / cover URL);
+   - Click **Burn Disc** to start the burning process!
+2. **Play Music**:
+   - Right-click any vanilla **Jukebox** to insert your custom disc/album;
+   - Press your configured key (Default: `R` or `Ctrl + R`) to open the **Jukebox Controller**;
+   - Click tracks in the playlist to jump, drag the seekbar to fast-forward/rewind, or click **Eject** to pop out the disc!
+3. **Customize Settings**:
+   - Open Mod Menu -> Local Music Disc -> Config to customize keybinds, subtitle colors (including Marquee mode), and countdown timers.
 
-### 📬 Feedback & Support
-If you encounter any bugs, have suggestions, or want to share feedback, please email:  
-📧 **`dashuaige282@gmail.com`** (or open an issue on GitHub)
+---
+
+<a name="chinese-中文"></a>
+## 🇨🇳 中文 (Chinese)
+
+一个功能强大且高度沉浸的 Minecraft Fabric 模组，**核心面向玩家的本地离线音乐播放**。允许玩家将存放在个人电脑本地的任意格式音频文件（`.mp3`、`.wav`、`.flac`、`.ogg`、`.m4a` 等）刻录为自定义音乐唱片与多曲目组合专辑。拥有真实的 3D 空间环绕立体声、全功能唱片机控制台、原图专辑封面提取与单层卡片渲染、炫彩跑马灯特效与多变量组合快捷键！
+
+### ⚖️ 绿色游戏倡议、合规声明与免责条款
+
+> [!IMPORTANT]
+> **1. 面向本地离线音乐定位**：本模组旨在为玩家提供个人**本地离线音频播放**的便利与乐趣，主要面向个人单机及私有好友环境中的合法音频播放体验。  
+> **2. 开发者严正反对态度**：开发者**坚决反对并严厉谴责**任何利用本模组上传、刻录、广播或传播违法违规、侵犯版权、淫秽色情、暴力恐怖、政治有害、恶意诽谤或侮辱攻击性内容的恶劣行为。  
+> **3. 倡导绿色文明游戏**：我们积极倡导健康、积极、友善、文明且合规的绿色游戏环境，坚决抵制不良信息侵害玩家体验。  
+> **4. 本模组不具备内容审核监督功能，呼吁服主/管理员加强监管**：本模组作为基础播放与刻录工具，**不配备任何自动内容审查、关键词过滤或人工监督功能**。强烈呼吁各大服务器服主、管理员及房主建立完善的社区公约，积极加强对联机环境中用户导入音频及广播内容的巡查与监管力度。  
+> **5. 用户自主责任与免责声明**：所有使用者及服务器运营方需对其导入、刻录与广播的全部音频及图像内容承担全部法律责任。开发者对任何第三方滥用模组产生的法律纠纷或违规后果不承担任何法律责任。
+
+### ✨ 核心特性 (v2.0.0)
+
+* 🎵 **本地离线音频即时刻录**：支持 `.mp3`、`.wav`、`.flac`、`.ogg`、`.m4a` 等主流音频格式，无需制作材质包，无需重启游戏。
+* 💽 **多曲目动态专辑系统**：一张唱片可连续追加刻录数十首曲目，支持专属分页专辑管理界面（重命名专辑、分页浏览、曲目管理）。
+* 🎮 **沉浸式唱片机控制台**：
+  * 完整播放控制：播放/暂停、上一曲、下一曲、列表循环（`🔁`）、随机播放（`🔀`）、单曲循环（`🔂`）。
+  * 可拖动进度条：实时显示已播放时间与右侧负数倒计时（`-02:45`）。
+  * **非暂停运行**：单人游戏中呼出控制面板时游戏世界不暂停，音乐与环境实时流动。
+* 🎨 **100% 真实原图封面与单层模型**：
+  * 自动解析音频内嵌 ID3/FLAC 封面或网络图片，sRGB 标准色彩校正，原色呈现无偏色。
+  * 手持、背包物品栏、展示框与地面掉落物采用轻薄单层双面唱片模型。
+* 🌈 **跑马灯（彩虹渐变）特效**：
+  * 底部 Actionbar 播放状态小字呈现平滑流动的霓虹彩虹色。
+  * 唱片机周围伴随音乐实时升腾起 25 阶全光谱渐变音符粒子。
+* ⌨️ **多变量组合按键自定义**：
+  * 支持在 Mod 列表中捕获单键（如 `R`）或多键组合（如 `Ctrl + V + M`），按 ESC 完成保存。
+* 🔊 **真实 3D 空间立体声与原版音量联动**：欧氏几何距离平滑衰减，即时响应原版【主音量】与【唱片机/音符盒音量】滑块。
+* 🧩 **模组兼容**：原生兼容 **Mod Menu** 配置屏幕与 **Jade** 方块信息显示。
+
+---
+
+<a name="japanese-日本語"></a>
+## 🇯🇵 日本語 (Japanese)
+
+ローカルPC内の**オフライン音楽再生**を主目的として設計されたMinecraft Fabric Modです。ローカル音源（`.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a`など）をゲーム内のカスタムレコードやアルバムに書き込み、ジュークボックスで再生可能。
+
+### ⚖️ コンプライアンスと免責事項
+> [!IMPORTANT]
+> **1. オフライン利用向け**: 本Modはローカル環境における個人的な音楽鑑賞のために開発されています。  
+> **2. 違法コンテンツへの反対姿勢**: 開発者は、違法行為、著作権侵害、公序良俗に反するコンテンツの共有に**断固として反対**します。  
+> **3. 健全なゲーム環境の推進**: クリーンで友好的なプレイ環境を推奨します。  
+> **4. 監視機能の非搭載と管理者への呼びかけ**: 本Modには**自動監査・検閲機能は搭載されていません**。サーバー管理者様は利用規約の徹底と音声コンテンツの適切な監視・管理をお願いいたします。  
+> **5. 免責事項**: ユーザー自身が使用する音声ファイルに関して全責任を負うものとします。
+
+---
+
+<a name="korean-한국어"></a>
+## 🇰🇷 한국어 (Korean)
+
+사용자 PC의 **오프라인 로컬 음악 감상**을 위해 개발된 마인크래프트 Fabric 모드입니다. 로컬 오디오 파일(`.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a` 등)을 커스텀 음반 및 앨범으로 제작하여 주크박스에서 재생할 수 있습니다.
+
+### ⚖️ 건전한 게임 환경 조성 및 면책 조항
+> [!IMPORTANT]
+> **1. 오프라인 음악 전용**: 본 모드는 로컬 저장소의 개인 음원 재생을 위해 제작되었습니다.  
+> **2. 불법 행위 반대**: 개발자는 불법 정보, 저작권 침해, 유해 콘텐츠의 배포 및 방송에 **단호히 반대**합니다.  
+> **3. 건전한 게임 플레이 지향**: 긍정적이고 깨끗한 게임 문화를 지향합니다.  
+> **4. 검열 기능 부재 및 서버 관리자 모니터링 촉구**: 본 모드에는 **자체적인 검열 및 모니터링 기능이 없습니다**. 서버 관리자는 멀티플레이 환경에서 사용자 음원 관리를 철저히 감독해 주시길 당부드립니다.  
+> **5. 법적 책임**: 사용자가 가져오는 모든 콘텐츠에 대한 법적 책임은 사용자 본인에게 있습니다.
+
+---
+
+<a name="español-spanish"></a>
+## 🇪🇸 Español (Spanish)
+
+Un mod de Minecraft Fabric orientado principalmente a la **reproducción de música local y sin conexión (offline)**. Te permite grabar archivos de audio (`.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a`, etc.) en discos de música personalizados y álbumes de varias pistas.
+
+### ⚖️ Cumplimiento Legal y Descargo de Responsabilidad
+> [!IMPORTANT]
+> **1. Enfoque Offline**: Diseñado exclusivamente para el disfrute de música local personal.  
+> **2. Rechazo de Contenido Ilegal**: Los desarrolladores **se oponen firmemente** a la difusión de contenido ilegal, con derechos de autor no autorizados o inapropiado.  
+> **3. Promoción del Juego Limpio**: Abogamos por una comunidad sana y respetuosa.  
+> **4. Sin Moderación Integrada**: Este mod **NO incluye herramientas automáticas de censura o moderación**. Se insta a los administradores de servidores a supervisar activamente el contenido de audio transmitido.  
+> **5. Responsabilidad del Usuario**: Cada usuario es plenamente responsable del material que reproduce.
+
+---
 
 ### 🛠️ Building from Source
+
 ```bash
 # Windows
 .\gradlew.bat build
@@ -79,239 +181,17 @@ If you encounter any bugs, have suggestions, or want to share feedback, please e
 # Linux / macOS
 ./gradlew build
 ```
-The compiled mod JAR will be located at `build/libs/local-music-disc-1.0.0.jar`.
+
+The compiled mod JAR will be located at `build/libs/local-music-disc-2.0.0.jar`.
 
 ---
 
-<a name="chinese-中文"></a>
-## 🇨🇳 中文 (Chinese)
+### 👥 Authors & Credits
 
-> ⚠️ **声明 / AI 生成与翻译提示**：  
-> 本项目由人工智能（AI）协助设计与生成。多语言文档经过自动化翻译器处理，部分语法或专业名词可能存在误差、瑕疵或翻译不准确之处，敬请谅解。欢迎提交 Issue 或 Pull Request 进行修正！
+* **Googleantigravity**
+* **Claude**
+* **Gemini**
+* **IENBU77**
 
-一个功能强大的 Minecraft Fabric 模组。允许玩家将本地任意格式的音乐（MP3 / WAV / FLAC / OGG / M4A 等）刻录成自定义唱片，放进游戏内的唱片机即可拥有真实 3D 空间立体声、音符粒子与正在播放提示的沉浸式音乐体验！
-
-### ✨ 核心特性
-- 🎵 **任意本地音乐即时刻录**：支持 `.mp3`、`.wav`、`.flac`、`.ogg`、`.m4a` 等主流音频格式，无需制作资源包，无需重启游戏。
-- 🔊 **真实 3D 空间立体声衰减**：基于玩家与唱片机方块的欧氏几何距离实时计算分贝衰减（靠近变响，远离变小，超出 64 格静音）。
-- 🎛️ **游戏音量设置深度联动**：音量不仅受距离影响，还会即时响应游戏设置中的 **【主音量】** 与 **【唱片机/音符盒音量】** 滑块。
-- ⏸️ **游戏暂停与退出世界同步**：
-  - 按下 **ESC 键暂停游戏** 时，音频**立即毫秒级暂停**，回到游戏无缝恢复；
-  - 点击 **保存并返回标题画面** 时，音频通道**彻底静止并释放**。
-- ✨ **原版音符粒子特效**：唱片机播放时上方持续漂浮五彩斑斓的 **音符粒子（`ParticleTypes.NOTE`）**。
-- 💬 **正在播放 HUD 提示**：放入唱片后，屏幕下方弹出黄色原版 `♪ 正在播放：歌名 - 歌手` 提示。
-- 🎨 **专属 GUI 与材质**：带有 **【浏览】** 按钮的原生 Windows 文件选择器，自动过滤音频格式并清理路径；拥有 3D 方块模型的 **【音乐刻录机】** 与专属唱片材质。
-- 🎁 **创造模式专属标签页**：创造模式物品栏新增专属模组分类，一键直接获取所有物品。
-
-### 🔨 合成配方
-
-#### 1. 空白唱片 (每次产出 3 张)
-```text
-┌──────┬──────┬──────┐
-│  纸  │ 铁锭 │  纸  │
-├──────┼──────┼──────┤
-│ 铁锭 │黑染料│ 铁锭 │  ====> 产出 3 × 空白唱片
-├──────┼──────┼──────┤
-│  纸  │ 铁锭 │  纸  │
-└──────┴──────┴──────┘
-```
-
-#### 2. 音乐刻录机
-```text
-┌──────┬──────┬──────┐
-│ 铁锭 │ 铁锭 │ 铁锭 │
-├──────┼──────┼──────┤
-│ 铁锭 │ 钻石 │ 铁锭 │  ====> 产出 1 × 音乐刻录机
-├──────┼──────┼──────┤
-│ 铁锭 │ 铁锭 │ 铁锭 │
-└──────┴──────┴──────┘
-```
-
-### 📖 使用指南
-1. 放置并右键打开 **【音乐刻录机】**；
-2. 在左侧放入一张 **【空白唱片】**；
-3. 点击 **【浏览】** 按钮选择你电脑上的音频文件（或直接在输入框粘贴文件路径）；
-4. 确认下方显示的歌曲元数据（歌名、歌手、时长）预览无误后，点击 **【开始刻录】**；
-5. 从右侧取出刻录好的 **【自定义音乐唱片】**；
-6. 手持唱片右键原版 **【唱片机】** 即可开始享受音乐！空手右键可取出唱片。
-
-### 👥 创作者
-- **Googleantigravity**
-- **Claude**
-- **Gemini**
-- **IENBU77**
-
-### 📬 反馈与建议
-如果您在使用过程中发现任何 Bug、问题或有改进建议，欢迎发送邮件至反馈邮箱：  
-📧 **`dashuaige282@gmail.com`**（或在 GitHub 提交 Issue）
-
----
-
-<a name="japanese-日本語"></a>
-## 🇯🇵 日本語 (Japanese)
-
-> ⚠️ **免責事項 / AI生成および翻訳に関するご注意**：  
-> 本プロジェクトは人工知能（AI）の支援を受けて作成・開発されました。また、多言語ドキュメントは自動翻訳ツールを使用しているため、一部の表現や用語に不正確な箇所や誤りが含まれている可能性があります。不自然な点や修正がございましたら、IssueやPull Requestにてお知らせください。
-
-Minecraft Fabric向けの多機能カスタムレコードMODです。PC内の任意の音楽ファイル（MP3 / WAV / FLAC / OGG / M4A など）をゲーム内のレコードに書き込み、ジュークボックスで本格的な3D空間オーディオ、音符パーティクル、再生中HUD表示をお楽しみいただけます！
-
-### ✨ 主な機能
-- 🎵 **ローカル音源を直接書き込み**：リソースパックの作成やゲームの再起動不要で、PC内の音楽ファイルを即座にレコード化。
-- 🔊 **リアルな3D立体音響**：プレイヤーとジュークボックス間の距離に応じて音量をリアルタイム減衰（64ブロック離れると無音になります）。
-- 🎛️ **バニラ音量設定と完全連動**：ゲーム内の「主音量」および「ジュークボックス／音符ブロック」の音量スライダーに対応。
-- ⏸️ **一時停止・ワールド退出同期**：
-  - **ESCキーでゲームを一時停止**すると音楽も瞬時に一時停止し、復帰時にシームレスに再開。
-  - **ワールド退出（タイトルへ戻る）**時にオーディオチャンネルを自動停止・解放。
-- ✨ **音符パーティクル演出**：再生中、ジュークボックスの上部にカラフルな音符パーティクルが舞い上がります。
-- 💬 **再生中HUDメッセージ**：レコード挿入時、画面下部に黄色文字で `♪ 再生中：曲名 - アーティスト` を表示。
-- 📁 **ファイル選択ダイアログ**：専用GUIの「参照」ボタンからワンクリックでPC内の音源を選択可能。
-
-### 🔨 クラフトレシピ
-
-#### 1. ブランクディスク (3枚作成)
-```text
-┌──────┬──────┬──────┐
-│  紙  │ 铁インゴット │  紙  │
-├──────┼──────┼──────┤
-│ 铁インゴット │ 黒色の染料 │ 铁インゴット │ ===> 3 × ブランクディスク
-├──────┼──────┼──────┤
-│  紙  │ 铁インゴット │  紙  │
-└──────┴──────┴──────┘
-```
-
-#### 2. レコード書き込み機 (Music Burner)
-```text
-┌──────┬──────┬──────┐
-│ 铁インゴット │ 铁インゴット │ 铁インゴット │
-├──────┼──────┼──────┤
-│ 铁インゴット │ ダイヤ │ 铁インゴット │ ===> 1 × レコード書き込み機
-├──────┼──────┼──────┤
-│ 铁インゴット │ 铁インゴット │ 铁インゴット │
-└──────┴──────┴──────┘
-```
-
-### 👥 開発者クレジット
-- **Googleantigravity**
-- **Claude**
-- **Gemini**
-- **IENBU77**
-
-### 📬 フィードバック・お問い合わせ
-バグ報告やご意見・ご要望がございましたら、下記メールアドレスまでお気軽にお送りください：  
-📧 **`dashuaige282@gmail.com`**（またはGitHubのIssueへ）
-
----
-
-<a name="korean-한국어"></a>
-## 🇰🇷 한국어 (Korean)
-
-> ⚠️ **면책 조항 / AI 생성 및 번역 안내**：  
-> 본 프로젝트는 인공지능(AI)의 도움을 받아 개발 및 제작되었습니다. 다국어 문서는 자동 번역기를 사용하여 작성되었으므로 일부 용어 및 문맥에 오역이나 오류가 포함될 수 있습니다. 오류 발견 시 Issue 또는 Pull Request를 통해 제보해 주시면 감사하겠습니다.
-
-Minecraft Fabric용 고기능 커스텀 음반 모드입니다. 컴퓨터에 저장된 로컬 음원 파일(`.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a` 등)을 게임 내 빈 음반에 직접 구워내어, 주크박스에서 생생한 3D 공간 입체 음향, 음표 파티클 및 재생 알림과 함께 음악을 즐길 수 있습니다!
-
-### ✨ 주요 기능
-- 🎵 **로컬 음악 즉시 굽기**：리소스팩 제작이나 게임 재시작 없이 PC 내 음원을 즉시 음반으로 변환.
-- 🔊 **실시간 3D 공간 음향**：플레이어와 주크박스 사이의 거리를 계산하여 자연스럽게 음량 감쇠 (64블록 이상 벗어나면 음소거).
-- 🎛️ **바닐라 사운드 설정 연동**：게임 내 **전체 음량** 및 **주크박스/소리 블록 음량** 슬라이더 완벽 지원.
-- ⏸️ **일시정지 및 월드 퇴장 동기화**：
-  - **ESC 일시정지** 시 음악도 즉시 멈추고 복귀 시 끊김 없이 재생 재개.
-  - **타이틀 화면으로 나가기** 시 오디오가 안전하게 즉시 중지 및 리소스 해제.
-- ✨ **음표 파티클 효과**：재생 중 주크박스 상단에 다채로운 음표 파티클(`ParticleTypes.NOTE`) 지속 발생.
-- 💬 **현재 재생 중 HUD 알림**：음반 삽입 시 화면 하단에 `♪ 현재 재생 중: 제목 - 아티스트` 표시.
-- 📁 **파일 탐색기 지원**：GUI의 **찾아보기(Browse)** 버튼으로 PC 내 오디오 파일을 간편하게 선택.
-
-### 🔨 조합법
-
-#### 1. 빈 음반 (3개 제작)
-```text
-┌──────┬──────┬──────┐
-│  종이 │ 철괴 │  종이 │
-├──────┼──────┼──────┤
-│ 철괴 │검은색 염료│ 철괴 │ ===> 3 × 빈 음반
-├──────┼──────┼──────┤
-│  종이 │ 철괴 │  종이 │
-└──────┴──────┴──────┘
-```
-
-#### 2. 음반 레코더 (Music Burner)
-```text
-┌──────┬──────┬──────┐
-│ 철괴 │ 철괴 │ 철괴 │
-├──────┼──────┼──────┤
-│ 철괴 │다이아몬드│ 철괴 │ ===> 1 × 음반 레코더
-├──────┼──────┼──────┤
-│ 철괴 │ 철괴 │ 철괴 │
-└──────┴──────┴──────┘
-```
-
-### 👥 제작자
-- **Googleantigravity**
-- **Claude**
-- **Gemini**
-- **IENBU77**
-
-### 📬 피드백 및 문의
-버그 제보나 의견 및 건의사항이 있으시면 아래 이메일로 보내주시기 바랍니다：  
-📧 **`dashuaige282@gmail.com`** (또는 GitHub Issue)
-
----
-
-<a name="español-spanish"></a>
-## 🇪🇸 Español (Spanish)
-
-> ⚠️ **Descargo de responsabilidad / Aviso de generación por IA**:  
-> Este proyecto fue desarrollado y generado con la asistencia de Inteligencia Artificial (IA). La documentación multilingüe se tradujo mediante herramientas automáticas, por lo que puede contener imprecisiones, matices contextuales o errores de traducción. ¡Cualquier corrección mediante Issues o Pull Requests es bienvenida!
-
-¡Un potente mod para Minecraft Fabric que permite grabar cualquier archivo de audio local (`.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a`, etc.) en discos de música personalizados dentro del juego, con audio espacial 3D inmersivo, partículas de notas musicales, sincronización de pausa y avisos en pantalla!
-
-### ✨ Características Principales
-- 🎵 **Graba Cualquier Audio Local**: Compatible con `.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a` y más, sin necesidad de resource packs ni reiniciar el juego.
-- 🔊 **Audio Espacial 3D Realista**: Calcula la distancia entre el jugador y el tocadiscos en tiempo real (atenuación de volumen hasta 64 bloques).
-- 🎛️ **Integración con los Ajustes de Sonido**: Responde directamente a los controles deslizantes de **Volumen principal** y **Tocadiscos/Bloques musicales**.
-- ⏸️ **Sincronización con Pausa y Salida del Mundo**:
-  - Al presionar **ESC para pausar**, el audio se detiene al instante y se reanuda de forma fluida al volver al juego.
-  - Al salir al menú principal, el audio se detiene y libera los recursos del sistema de inmediato.
-- ✨ **Partículas de Notas Musicales**: Genera partículas de notas coloridas sobre el tocadiscos mientras se reproduce música.
-- 💬 **Aviso HUD "Reproduciendo ahora"**: Muestra el aviso amarillo original `♪ Reproduciendo: Título - Artista` al insertar el disco.
-- 📁 **Selector de Archivos Integrado**: Botón **Examinar** para abrir el cuadro de diálogo nativo y seleccionar archivos de música fácilmente.
-
-### 🔨 Recetas de Crafteo
-
-#### 1. Disco en Blanco (Produce 3)
-```text
-┌────────┬────────────┬────────┐
-│ Papel  │Lingote Hierro│ Papel  │
-├────────┼────────────┼────────┤
-│Ling.Hierro│Tinte Negro│Ling.Hierro│ ===> 3 × Disco en Blanco
-├────────┼────────────┼────────┤
-│ Papel  │Lingote Hierro│ Papel  │
-└────────┴────────────┴────────┘
-```
-
-#### 2. Grabadora de Música (Music Burner)
-```text
-┌────────────┬────────────┬────────────┐
-│Lingote Hierro│Lingote Hierro│Lingote Hierro│
-├────────────┼────────────┼────────────┤
-│Lingote Hierro│  Diamante  │Lingote Hierro│ ===> 1 × Grabadora de Música
-├────────────┼────────────┼────────────┤
-│Lingote Hierro│Lingote Hierro│Lingote Hierro│
-└────────────┴────────────┴────────────┘
-```
-
-### 👥 Autores y Créditos
-- **Googleantigravity**
-- **Claude**
-- **Gemini**
-- **IENBU77**
-
-### 📬 Comentarios y Soporte
-Si encuentras algún error o tienes sugerencias, por favor envía un correo electrónico a:  
-📧 **`dashuaige282@gmail.com`** (o abre un Issue en GitHub)
-
----
-
-## 📄 License (开源协议 / ライセンス / 라이선스 / Licencia)
-
-This project is licensed under the [MIT License](LICENSE).
+### 📬 Feedback & Support
+If you encounter any bugs or have suggestions, please email: 📧 **dashuaige282@gmail.com** (or open an issue on GitHub).

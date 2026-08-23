@@ -32,6 +32,10 @@ dependencies {
 	// Fabric API
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
+	// Jade API optional compile-only
+	compileOnly files('libs/Jade.jar')
+	compileOnly files('libs/modmenu.jar')
+
 	// ─── Bundled Libraries ────────────────────────────────────────────────────
 	// JAudioTagger: reads ID3/MP4/FLAC/OGG metadata tags from local audio files.
 	implementation 'net.jthink:jaudiotagger:3.0.1'
